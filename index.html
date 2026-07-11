@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>JM Health | Consultoría en Salud</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f4fdfd;
+color:#333;
+}
+
+/* Barra */
+
+header{
+position:fixed;
+top:0;
+width:100%;
+background:rgba(255,255,255,.95);
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 10%;
+box-shadow:0 5px 20px rgba(0,0,0,.1);
+z-index:1000;
+}
+
+.logo{
+font-size:30px;
+font-weight:bold;
+color:#009688;
+}
+
+.logo span{
+color:#0d47a1;
+}
+
+nav a{
+text-decoration:none;
+margin-left:25px;
+color:#333;
+font-weight:600;
+transition:.4s;
+}
+
+nav a:hover{
+color:#009688;
+}
+
+/* Hero */
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+url("https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1600&q=80");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero h1{
+font-size:60px;
+animation:fadeDown 1.5s;
+}
+
+.hero h2{
+font-size:25px;
+margin-top:20px;
+font-weight:300;
+animation:fadeUp 2s;
+}
+
+.hero p{
+margin-top:25px;
+font-size:18px;
+max-width:800px;
+line-height:1.7;
+animation:fadeUp 2.5s;
+}
+
+.btn{
+display:inline-block;
+margin-top:40px;
+padding:18px 40px;
+background:#00c853;
+color:white;
+text-decoration:none;
+border-radius:50px;
+font-size:18px;
+font-weight:bold;
+transition:.4s;
+}
+
+.btn:hover{
+transform:scale(1.1);
+background:#009688;
+}
+
+/* Servicios */
+
+section{
+padding:90px 10%;
+}
+
+.titulo{
+text-align:center;
+font-size:42px;
+color:#0d47a1;
+margin-bottom:60px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+padding:40px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 10px 30px rgba(0,0,0,.1);
+transition:.5s;
+}
+
+.card:hover{
+transform:translateY(-15px);
+background:linear-gradient(135deg,#00bfa5,#00c853);
+color:white;
+}
+
+.card i{
+font-size:60px;
+margin-bottom:20px;
+color:#009688;
+}
+
+.card:hover i{
+color:white;
+}
+
+.card h3{
+margin-bottom:20px;
+}
+
+/* Nosotros */
+
+.about{
+display:flex;
+align-items:center;
+gap:50px;
+flex-wrap:wrap;
+}
+
+.about img{
+width:500px;
+border-radius:20px;
+box-shadow:0 15px 35px rgba(0,0,0,.2);
+}
+
+.about-text{
+flex:1;
+}
+
+.about-text h2{
+color:#0d47a1;
+font-size:40px;
+margin-bottom:20px;
+}
+
+.about-text p{
+line-height:1.8;
+font-size:18px;
+}
+
+/* CTA */
+
+.cta{
+background:linear-gradient(135deg,#0d47a1,#009688);
+color:white;
+text-align:center;
+padding:90px 20px;
+}
+
+.cta h2{
+font-size:45px;
+}
+
+.cta p{
+margin:20px auto;
+max-width:700px;
+font-size:20px;
+}
+
+/* Redes */
+
+.social{
+display:flex;
+justify-content:center;
+gap:25px;
+margin-top:35px;
+}
+
+.social a{
+width:70px;
+height:70px;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+background:white;
+color:#009688;
+font-size:30px;
+transition:.5s;
+text-decoration:none;
+}
+
+.social a:hover{
+background:#00c853;
+color:white;
+transform:rotate(360deg);
+}
+
+/* Footer */
+
+footer{
+background:#0d47a1;
+color:white;
+padding:30px;
+text-align:center;
+}
+
+/* Animaciones */
+
+@keyframes fadeDown{
+from{
+opacity:0;
+transform:translateY(-80px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(80px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:40px;
+}
+
+.hero h2{
+font-size:20px;
+}
+
+.about img{
+width:100%;
+}
+
+nav{
+display:none;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">JM <span>Health</span></div>
+
+<nav>
+
+<a href="#">Inicio</a>
+
+<a href="#servicios">Servicios</a>
+
+<a href="#nosotros">Nosotros</a>
+
+<a href="#contacto">Contacto</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div>
+
+<h1>JM HEALTH</h1>
+
+<h2>Consultoría Profesional en Salud</h2>
+
+<p>
+
+Brindamos asesoría especializada para instituciones públicas,
+clínicas, empresas y profesionales del sector salud,
+desarrollando estrategias que mejoran la calidad,
+la gestión y el cumplimiento de los estándares sanitarios.
+
+</p>
+
+<a href="#contacto" class="btn">
+Solicitar Asesoría
+</a>
+
+</div>
+
+</section>
+
+<section id="servicios">
+
+<h2 class="titulo">
+Nuestros Servicios
+</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<i class="fas fa-user-doctor"></i>
+
+<h3>Consultoría en Salud</h3>
+
+<p>
+
+Asesoría especializada para instituciones públicas y privadas.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fas fa-hospital"></i>
+
+<h3>Gestión Hospitalaria</h3>
+
+<p>
+
+Optimización de procesos administrativos y asistenciales.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fas fa-file-medical"></i>
+
+<h3>Normativas</h3>
+
+<p>
+
+Cumplimiento de normas del sector salud y auditorías.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fas fa-chart-line"></i>
+
+<h3>Planeamiento Estratégico</h3>
+
+<p>
+
+Diseño de indicadores, mejora continua y crecimiento institucional.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fas fa-user-nurse"></i>
+
+<h3>Capacitaciones</h3>
+
+<p>
+
+Cursos y entrenamiento para personal de salud.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fas fa-heart-pulse"></i>
+
+<h3>Calidad en Salud</h3>
+
+<p>
+
+Implementación de sistemas de calidad y seguridad del paciente.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="nosotros">
+
+<div class="about">
+
+<img src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=900&q=80">
+
+<div class="about-text">
+
+<h2>¿Quiénes Somos?</h2>
+
+<p>
+
+En JM Health ofrecemos soluciones integrales de consultoría en salud,
+acompañando a nuestros clientes en el fortalecimiento de la gestión,
+la calidad de atención y el cumplimiento de las regulaciones sanitarias.
+
+Nuestra misión es contribuir al desarrollo de organizaciones más eficientes,
+innovadoras y enfocadas en el bienestar de las personas.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="cta" id="contacto">
+
+<h2>Transformemos juntos la gestión de la salud</h2>
+
+<p>
+
+Solicita una reunión y descubre cómo podemos impulsar tu organización.
+
+</p>
+
+<a href="mailto:contacto@jmhealth.com" class="btn">
+
+Contáctanos
+
+</a>
+
+<div class="social">
+
+<a href="#"><i class="fab fa-facebook-f"></i></a>
+
+<a href="#"><i class="fab fa-instagram"></i></a>
+
+<a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+<a href="#"><i class="fab fa-whatsapp"></i></a>
+
+<a href="#"><i class="fab fa-youtube"></i></a>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>JM Health © 2026</h3>
+
+<p>
+Consultoría Profesional en Salud
+</p>
+
+</footer>
+
+</body>
+</html>
